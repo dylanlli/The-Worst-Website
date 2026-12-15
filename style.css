@@ -1,0 +1,20 @@
+.color-box { background-color: red; 
+            width: 40Px;
+            height:20px;}
+.color-box { background-color: blue; 
+           widht:20px
+           heigth:40px;}
+p{ background-color: drak gray;
+  color: white; }
+
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  animation-name: myAnimation;
+  animation-duration: 200s;
+}
+@keyframes myAnimation {
+  from {background-color: red;}
+  to {background-color: yellow;}
+}
